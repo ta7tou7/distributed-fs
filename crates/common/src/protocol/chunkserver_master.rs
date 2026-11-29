@@ -9,7 +9,7 @@ pub enum ChunkServerMessage {
 pub struct Heartbeat {}
 
 impl Serialize for Heartbeat {
-    fn serialize<W: Write>(&self, writer: &mut W) -> Result<()> {
+    fn serialize<W: Write>(&self, _: &mut W) -> Result<()> {
         Ok(())
     }
 }
@@ -22,7 +22,7 @@ impl Tagged for Heartbeat {
 pub struct CheckPoint {}
 
 impl Serialize for CheckPoint {
-    fn serialize<W: Write>(&self, writer: &mut W) -> Result<()> {
+    fn serialize<W: Write>(&self, _: &mut W) -> Result<()> {
         Ok(())
     }
 }

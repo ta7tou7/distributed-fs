@@ -55,11 +55,11 @@ pub struct FileDataOutputStream {
 }
 
 impl FileDataOutputStream {
-    pub fn write(&mut self, data: &[u8]) {
+    pub fn write(&mut self, _: &[u8]) {
         todo!()
     }
 
-    pub fn read(&mut self, data: &mut [u8]) {
+    pub fn read(&mut self, _: &mut [u8]) {
         todo!()
     }
 }

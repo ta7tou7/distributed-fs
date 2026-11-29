@@ -54,7 +54,7 @@ impl Serialize for String {
         let len = bytes.len() as u32;
         len.serialize(writer)?;
         // sending the actual payload
-        writer.write_all(&bytes)
+        writer.write_all(bytes)
     }
 }
 

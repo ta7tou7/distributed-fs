@@ -1,7 +1,6 @@
 use crate::protocol::{Deserialize, Serialize};
 use std::io::{Read, Write};
 
-pub mod model;
 pub mod protocol;
 pub mod threadpool;
 
